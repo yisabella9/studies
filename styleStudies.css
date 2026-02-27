@@ -702,3 +702,208 @@ nav a:hover::after {
     font-size: 0.9rem;
     color: #aaa;
 }
+
+
+/* ================= AJUSTES GERAIS ================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Corrige largura excessiva da hero */
+.hero {
+    padding: 120px 8%;
+    gap: 40px;
+}
+
+.hero-imagem img {
+    width: 100%;
+    max-width: 420px;
+}
+
+/* Remove conflito antigo */
+.hero-text h1 {
+    font-size: 42px;
+}
+
+/* ================= HEADER RESPONSIVO ================= */
+
+@media (max-width: 1024px) {
+    .topo {
+        padding: 20px 30px;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .topo {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+/* ================= HERO ================= */
+
+@media (max-width: 992px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 100px 8%;
+    }
+
+    .hero-texto {
+        max-width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .hero-imagem img {
+        margin-top: 30px;
+        max-width: 320px;
+    }
+}
+
+/* ================= SOBRE ================= */
+
+@media (max-width: 992px) {
+    .sobre {
+        flex-direction: column;
+        text-align: center;
+        padding: 80px 8%;
+    }
+
+    .sobre-imagem img {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .sobre-conteudo {
+        max-width: 100%;
+    }
+}
+
+/* ================= BENEFÍCIOS ================= */
+
+@media (max-width: 768px) {
+    .beneficios {
+        padding: 80px 8%;
+    }
+
+    .beneficio {
+        text-align: center;
+    }
+}
+
+/* ================= FEATURES ================= */
+
+@media (max-width: 768px) {
+
+    .features {
+        padding: 80px 8%;
+    }
+
+    .features-container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .features-col {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .features-app img {
+        width: 250px;
+    }
+}
+
+/* ================= ODS ================= */
+
+@media (max-width: 768px) {
+
+    .ods {
+        padding: 80px 8%;
+    }
+
+    .ods-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .ods-cards {
+        flex-direction: column;
+    }
+
+    .ods-imagem img {
+        max-width: 300px;
+        margin-top: 30px;
+    }
+}
+
+/* ================= CUSTOS ================= */
+
+@media (max-width: 768px) {
+
+    .custos {
+        padding: 80px 8%;
+    }
+
+    .custos-container {
+        grid-template-columns: 1fr;
+    }
+
+    .custo-item {
+        transform: none !important;
+    }
+
+    .destaque {
+        transform: none !important;
+    }
+}
+
+/* ================= CONTATO ================= */
+
+@media (max-width: 768px) {
+
+    .contato-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .info-item {
+        justify-content: center;
+    }
+}
+
+/* ================= FOOTER ================= */
+
+@media (max-width: 768px) {
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
